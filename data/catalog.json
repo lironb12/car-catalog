@@ -1,0 +1,2861 @@
+{
+ "meta": {
+  "updated": "2026-12-01",
+  "log": [
+   [
+    "2026-12-01",
+    "הקטלוג נבנה: BMW, מרצדס-בנץ, פורשה"
+   ]
+  ]
+ },
+ "brands": {
+  "bmw": {
+   "name": "BMW",
+   "tagline": "כל הסדרות: מהסדרה 1 ועד XM, כולל Neue Klasse החשמלית.",
+   "src": "https://www.bmw.co.uk/en/all-models.html",
+   "palettes": {
+    "def": [
+     [
+      "Alpine White",
+      "#f2f2ee"
+     ],
+     [
+      "Black Sapphire",
+      "#1a1c20"
+     ],
+     [
+      "Mineral White",
+      "#e2e2dc"
+     ],
+     [
+      "Brooklyn Grey",
+      "#8c9094"
+     ],
+     [
+      "Skyscraper Grey",
+      "#9a9ea0"
+     ],
+     [
+      "Portimao Blue",
+      "#1f4fa0"
+     ],
+     [
+      "Tanzanite Blue",
+      "#24243f"
+     ],
+     [
+      "Cape York Green",
+      "#2f4a3c"
+     ],
+     [
+      "Vegas Red",
+      "#9c1b25"
+     ],
+     [
+      "Dune Grey",
+      "#a69a86"
+     ]
+    ],
+    "nk": [
+     [
+      "Alpine White",
+      "#f2f2ee"
+     ],
+     [
+      "Black Sapphire",
+      "#1a1c20"
+     ],
+     [
+      "Mineral White",
+      "#e2e2dc"
+     ],
+     [
+      "Brooklyn Grey",
+      "#8c9094"
+     ],
+     [
+      "Space Silver",
+      "#b5b8bb"
+     ],
+     [
+      "Fire Red",
+      "#a51d24"
+     ],
+     [
+      "Le Castellet Blue",
+      "#2d5aa6"
+     ],
+     [
+      "Polarized Grey",
+      "#4d5257"
+     ],
+     [
+      "Ocean Wave Blue",
+      "#6f8fa6"
+     ],
+     [
+      "Eucalyptus Green",
+      "#6f8478"
+     ]
+    ],
+    "two": [
+     [
+      "Alpine White",
+      "#f2f2ee"
+     ],
+     [
+      "Black Sapphire",
+      "#1a1c20"
+     ],
+     [
+      "Brooklyn Grey",
+      "#8c9094"
+     ],
+     [
+      "Cape York Green",
+      "#2f4a3c"
+     ],
+     [
+      "Frozen Portimao Blue",
+      "#2a4f8c"
+     ],
+     [
+      "Frozen Pure Grey",
+      "#a7a9a8"
+     ],
+     [
+      "Portimao Blue",
+      "#1f4fa0"
+     ],
+     [
+      "Skyscraper Grey",
+      "#9a9ea0"
+     ],
+     [
+      "Storm Bay",
+      "#4b545c"
+     ],
+     [
+      "Tanzanite Blue",
+      "#24243f"
+     ],
+     [
+      "Thundernight",
+      "#3b2b4a"
+     ],
+     [
+      "Vegas Red",
+      "#9c1b25"
+     ]
+    ],
+    "four": [
+     [
+      "Arctic Race Blue",
+      "#2a6fb0"
+     ],
+     [
+      "Black Sapphire",
+      "#1a1c20"
+     ],
+     [
+      "Brooklyn Grey",
+      "#8c9094"
+     ],
+     [
+      "Cape York Green",
+      "#2f4a3c"
+     ],
+     [
+      "Fire Red",
+      "#a51d24"
+     ],
+     [
+      "Mineral White",
+      "#e2e2dc"
+     ],
+     [
+      "Portimao Blue",
+      "#1f4fa0"
+     ]
+    ],
+    "five": [
+     [
+      "Mineral White",
+      "#e2e2dc"
+     ],
+     [
+      "Carbon Black",
+      "#1b2230"
+     ],
+     [
+      "Dark Graphite",
+      "#3a3d40"
+     ],
+     [
+      "Oxide Grey",
+      "#6b6a66"
+     ],
+     [
+      "Frozen Pure Grey",
+      "#a7a9a8"
+     ],
+     [
+      "Brooklyn Grey",
+      "#8c9094"
+     ],
+     [
+      "Phytonic Blue",
+      "#2c4a73"
+     ],
+     [
+      "Frozen Portimao Blue",
+      "#2a4f8c"
+     ],
+     [
+      "Tanzanite Blue",
+      "#24243f"
+     ],
+     [
+      "Cape York Green",
+      "#2f4a3c"
+     ],
+     [
+      "Vegas Red",
+      "#9c1b25"
+     ]
+    ],
+    "m5": [
+     [
+      "Alpine White",
+      "#f2f2ee"
+     ],
+     [
+      "Carbon Black",
+      "#1b2230"
+     ],
+     [
+      "Black Sapphire",
+      "#1a1c20"
+     ],
+     [
+      "Sophisto Grey",
+      "#3c3f42"
+     ],
+     [
+      "Marina Bay Blue",
+      "#1d3f8a"
+     ],
+     [
+      "Storm Bay",
+      "#4b545c"
+     ],
+     [
+      "Brooklyn Grey",
+      "#8c9094"
+     ],
+     [
+      "Frozen Brooklyn Grey",
+      "#7f8286"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "id": "1-series",
+     "name": "סדרה 1",
+     "body": "hatch",
+     "pal": "def",
+     "v": [
+      [
+       "120 Sport",
+       "P"
+      ],
+      [
+       "M135 xDrive",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/1-series/1-series-5doors/bmw-1-series.html"
+    },
+    {
+     "id": "2-coupe",
+     "name": "סדרה 2 קופה",
+     "body": "coupe",
+     "pal": "two",
+     "v": [
+      [
+       "220i M Sport",
+       "P"
+      ],
+      [
+       "M240i xDrive",
+       "P"
+      ],
+      [
+       "M2",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/2-series/2-series-coupe/bmw-2-series-coupe.html"
+    },
+    {
+     "id": "2-gran-coupe",
+     "name": "סדרה 2 גראן קופה",
+     "body": "sedan",
+     "pal": "two",
+     "v": [
+      [
+       "220 M Sport",
+       "P"
+      ],
+      [
+       "M235 xDrive",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/2-series/gran-coupe/bmw-2-series-gran-coupe.html"
+    },
+    {
+     "id": "2-active-tourer",
+     "name": "סדרה 2 אקטיב טורר",
+     "body": "hatch",
+     "pal": "def",
+     "v": [
+      [
+       "220i Sport",
+       "P"
+      ],
+      [
+       "225e xDrive",
+       "H"
+      ]
+     ]
+    },
+    {
+     "id": "3-sedan",
+     "name": "סדרה 3 סדאן",
+     "body": "sedan",
+     "pal": "nk",
+     "new": 1,
+     "v": [
+      [
+       "320",
+       "P"
+      ],
+      [
+       "M350 xDrive",
+       "P"
+      ],
+      [
+       "M3 Competition xDrive",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/3-series/saloon/bmw-3-series-saloon.html"
+    },
+    {
+     "id": "3-touring",
+     "name": "סדרה 3 טורינג",
+     "body": "wagon",
+     "pal": "def",
+     "v": [
+      [
+       "320i Sport",
+       "P"
+      ],
+      [
+       "330e",
+       "H"
+      ],
+      [
+       "M340i xDrive",
+       "P"
+      ],
+      [
+       "M3 Competition xDrive Touring",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/3-series/3-series-touring/3-series-touring-g21-ice-lci.html"
+    },
+    {
+     "id": "i3",
+     "name": "i3 סדאן",
+     "body": "sedan",
+     "pal": "nk",
+     "new": 1,
+     "v": [
+      [
+       "i3",
+       "E"
+      ],
+      [
+       "i3 M60 xDrive (בקרוב)",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/3-series/saloon/bmw-i3-saloon.html"
+    },
+    {
+     "id": "4-coupe",
+     "name": "סדרה 4 קופה",
+     "body": "coupe",
+     "pal": "four",
+     "v": [
+      [
+       "420i M Sport",
+       "P"
+      ],
+      [
+       "M440i xDrive",
+       "P"
+      ],
+      [
+       "M4 Competition xDrive",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/4-series/coupe/bmw-4-series-coupe.html"
+    },
+    {
+     "id": "4-gran-coupe",
+     "name": "סדרה 4 גראן קופה / i4",
+     "body": "sedan",
+     "pal": "four",
+     "v": [
+      [
+       "420i M Sport",
+       "P"
+      ],
+      [
+       "M440i xDrive",
+       "P"
+      ],
+      [
+       "i4 M60 xDrive",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/4-series/gran-coupe/bmw-4-series-gran-coupe.html"
+    },
+    {
+     "id": "4-convertible",
+     "name": "סדרה 4 קבריולט",
+     "body": "convertible",
+     "pal": "four",
+     "v": [
+      [
+       "420i M Sport",
+       "P"
+      ],
+      [
+       "M440i xDrive",
+       "P"
+      ],
+      [
+       "M4 Competition xDrive",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/4-series/4-series-cabrio/bmw-4-series-convertible.html"
+    },
+    {
+     "id": "5-sedan",
+     "name": "סדרה 5 סדאן",
+     "body": "sedan",
+     "pal": "five",
+     "v": [
+      [
+       "520i M Sport",
+       "P"
+      ],
+      [
+       "530e",
+       "H"
+      ],
+      [
+       "M5",
+       "H"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/5-series/saloon/bmw-5-series-saloon-overview.html"
+    },
+    {
+     "id": "5-touring",
+     "name": "סדרה 5 טורינג",
+     "body": "wagon",
+     "pal": "five",
+     "v": [
+      [
+       "520i M Sport",
+       "P"
+      ],
+      [
+       "530e",
+       "H"
+      ],
+      [
+       "M5 Touring",
+       "H"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/5-series/5-series-touring/bmw-5-series-touring-overview.html"
+    },
+    {
+     "id": "i5",
+     "name": "i5 סדאן וטורינג",
+     "body": "sedan",
+     "pal": "five",
+     "v": [
+      [
+       "i5",
+       "E"
+      ],
+      [
+       "i5 M60 xDrive",
+       "E"
+      ],
+      [
+       "i5 Touring",
+       "E"
+      ],
+      [
+       "i5 M60 xDrive Touring",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/bmw-i/i5/bmw-i5-overview.html"
+    },
+    {
+     "id": "7-series",
+     "name": "סדרה 7 / i7",
+     "body": "sedan",
+     "pal": "m5",
+     "new": 1,
+     "v": [
+      [
+       "750e xDrive",
+       "H"
+      ],
+      [
+       "M760e xDrive",
+       "H"
+      ],
+      [
+       "i7",
+       "E"
+      ],
+      [
+       "i7 M70 xDrive",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/7-series/saloon/bmw-7-series-saloon.html"
+    },
+    {
+     "id": "8-series",
+     "name": "סדרה 8",
+     "body": "coupe",
+     "pal": "m5",
+     "v": [
+      [
+       "8 Series Coupé M",
+       "P"
+      ],
+      [
+       "8 Series Gran Coupé M",
+       "P"
+      ],
+      [
+       "8 Series Convertible M",
+       "P"
+      ]
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Z4 רודסטר",
+     "body": "convertible",
+     "pal": "two",
+     "v": [
+      [
+       "sDrive20i M Sport",
+       "P"
+      ],
+      [
+       "M40i",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/z-series/z4-roadster/bmw-z4-roadster.html"
+    },
+    {
+     "id": "x1",
+     "name": "X1 / iX1",
+     "body": "suv",
+     "pal": "def",
+     "v": [
+      [
+       "sDrive20i",
+       "P"
+      ],
+      [
+       "sDrive18d",
+       "D"
+      ],
+      [
+       "xDrive25e",
+       "H"
+      ],
+      [
+       "M35i xDrive",
+       "P"
+      ],
+      [
+       "iX1 eDrive20",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/x1/bmw-x1.html"
+    },
+    {
+     "id": "x2",
+     "name": "X2 / iX2",
+     "body": "suv",
+     "pal": "two",
+     "v": [
+      [
+       "sDrive20i",
+       "P"
+      ],
+      [
+       "M35i xDrive",
+       "P"
+      ],
+      [
+       "iX2 xDrive30",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/X2/bmw-x2-overview.html"
+    },
+    {
+     "id": "x3",
+     "name": "X3",
+     "body": "suv",
+     "pal": "def",
+     "v": [
+      [
+       "xDrive20i",
+       "P"
+      ],
+      [
+       "20d xDrive",
+       "D"
+      ],
+      [
+       "30e xDrive",
+       "H"
+      ],
+      [
+       "M50 xDrive",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/x3/bmw-x3.html"
+    },
+    {
+     "id": "ix3",
+     "name": "iX3 (Neue Klasse)",
+     "body": "suv",
+     "pal": "nk",
+     "new": 1,
+     "v": [
+      [
+       "iX3 50 xDrive",
+       "E"
+      ],
+      [
+       "iX3 M60 xDrive (בקרוב)",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/ix3/bmw-ix3.html"
+    },
+    {
+     "id": "x4",
+     "name": "X4 / iX4",
+     "body": "suv",
+     "pal": "def",
+     "new": 1,
+     "v": [
+      [
+       "xDrive20d",
+       "D"
+      ],
+      [
+       "M40i",
+       "P"
+      ],
+      [
+       "X4 M Competition",
+       "P"
+      ],
+      [
+       "iX4",
+       "E"
+      ],
+      [
+       "iX4 M60 xDrive (בקרוב)",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/suv/bmw-ix4.html"
+    },
+    {
+     "id": "x5",
+     "name": "X5 / iX5",
+     "body": "suv",
+     "pal": "def",
+     "new": 1,
+     "v": [
+      [
+       "40d xDrive",
+       "D"
+      ],
+      [
+       "50e xDrive",
+       "H"
+      ],
+      [
+       "M60e xDrive",
+       "H"
+      ],
+      [
+       "X5 M Competition",
+       "P"
+      ],
+      [
+       "iX5 60 xDrive",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/suv/bmw-x5.html"
+    },
+    {
+     "id": "x6",
+     "name": "X6",
+     "body": "suv",
+     "pal": "def",
+     "v": [
+      [
+       "xDrive40i",
+       "P"
+      ],
+      [
+       "xDrive30d",
+       "D"
+      ],
+      [
+       "M60i xDrive",
+       "P"
+      ],
+      [
+       "X6 M Competition",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/x6/bmw-x6.html"
+    },
+    {
+     "id": "x7",
+     "name": "X7",
+     "body": "suv",
+     "pal": "m5",
+     "v": [
+      [
+       "xDrive40i",
+       "P"
+      ],
+      [
+       "xDrive40d",
+       "D"
+      ],
+      [
+       "M60i xDrive",
+       "P"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/x7/bmw-x7.html"
+    },
+    {
+     "id": "xm",
+     "name": "XM",
+     "body": "suv",
+     "pal": "m5",
+     "v": [
+      [
+       "XM",
+       "H"
+      ],
+      [
+       "XM Label",
+       "H"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/m-models/xm/bmw-xm.html"
+    },
+    {
+     "id": "ix",
+     "name": "iX",
+     "body": "suv",
+     "pal": "def",
+     "v": [
+      [
+       "iX",
+       "E"
+      ],
+      [
+       "iX M70 xDrive",
+       "E"
+      ]
+     ],
+     "page": "https://www.bmw.co.uk/en/all-models/bmw-i/ix/bmw-ix.html"
+    }
+   ]
+  },
+  "mercedes": {
+   "name": "Mercedes-Benz",
+   "tagline": "מ־CLA החשמלית ועד מייבך: סדאנים, SUV, קופה ורודסטר.",
+   "src": "https://www.mbusa.com/en/vehicles",
+   "palettes": {
+    "def": [
+     [
+      "Polar White",
+      "#f3f3f0"
+     ],
+     [
+      "Black",
+      "#0f0f10"
+     ],
+     [
+      "Obsidian Black",
+      "#1c1d21"
+     ],
+     [
+      "Selenite Grey",
+      "#6c6e70"
+     ],
+     [
+      "Cirrus Silver",
+      "#b9bcbf"
+     ],
+     [
+      "Graphite Grey",
+      "#4a4c4f"
+     ],
+     [
+      "MANUFAKTUR Alpine Grey",
+      "#a8adae"
+     ],
+     [
+      "MANUFAKTUR Patagonia Red",
+      "#7e1a20"
+     ],
+     [
+      "Twilight Blue",
+      "#1e2a44"
+     ],
+     [
+      "MANUFAKTUR Moonlight White",
+      "#e9e8e2"
+     ]
+    ],
+    "glc": [
+     [
+      "Black",
+      "#0f0f10"
+     ],
+     [
+      "Polar White",
+      "#f3f3f0"
+     ],
+     [
+      "Graphite Grey",
+      "#4a4c4f"
+     ],
+     [
+      "Cirrus Silver",
+      "#b9bcbf"
+     ],
+     [
+      "MANUFAKTUR Alpine Grey",
+      "#a8adae"
+     ],
+     [
+      "Verde Silver",
+      "#8b9387"
+     ],
+     [
+      "Starling Blue",
+      "#2b4566"
+     ],
+     [
+      "MANUFAKTUR Patagonia Red",
+      "#7e1a20"
+     ],
+     [
+      "Obsidian Black",
+      "#1c1d21"
+     ],
+     [
+      "MANUFAKTUR Moonlight White",
+      "#e9e8e2"
+     ]
+    ],
+    "gle": [
+     [
+      "Black",
+      "#0f0f10"
+     ],
+     [
+      "Polar White",
+      "#f3f3f0"
+     ],
+     [
+      "Obsidian Black",
+      "#1c1d21"
+     ],
+     [
+      "Selenite Grey",
+      "#6c6e70"
+     ],
+     [
+      "Cirrus Silver",
+      "#b9bcbf"
+     ],
+     [
+      "MANUFAKTUR Alpine Grey",
+      "#a8adae"
+     ],
+     [
+      "Twilight Blue",
+      "#1e2a44"
+     ],
+     [
+      "MANUFAKTUR Moonlight White",
+      "#e9e8e2"
+     ]
+    ],
+    "compact": [
+     [
+      "Polar White",
+      "#f3f3f0"
+     ],
+     [
+      "Night Black",
+      "#111112"
+     ],
+     [
+      "Mountain Grey",
+      "#7a7c7d"
+     ],
+     [
+      "Cirrus Silver",
+      "#b9bcbf"
+     ],
+     [
+      "Starling Blue",
+      "#2b4566"
+     ],
+     [
+      "Black",
+      "#0f0f10"
+     ]
+    ],
+    "cle": [
+     [
+      "Black",
+      "#0f0f10"
+     ],
+     [
+      "Polar White",
+      "#f3f3f0"
+     ],
+     [
+      "Graphite Grey",
+      "#4a4c4f"
+     ],
+     [
+      "MANUFAKTUR Moonlight White",
+      "#e9e8e2"
+     ],
+     [
+      "Obsidian Black",
+      "#1c1d21"
+     ],
+     [
+      "MANUFAKTUR Alpine Grey",
+      "#a8adae"
+     ],
+     [
+      "Sun Yellow",
+      "#e9b81f"
+     ],
+     [
+      "Spectral Blue",
+      "#1f4f9a"
+     ],
+     [
+      "MANUFAKTUR Patagonia Red",
+      "#7e1a20"
+     ],
+     [
+      "MANUFAKTUR Opalite White",
+      "#ecebe5"
+     ]
+    ],
+    "eclass": [
+     [
+      "Polar White",
+      "#f3f3f0"
+     ],
+     [
+      "Black",
+      "#0f0f10"
+     ],
+     [
+      "Obsidian Black",
+      "#1c1d21"
+     ],
+     [
+      "Graphite Grey",
+      "#4a4c4f"
+     ],
+     [
+      "Cirrus Silver",
+      "#b9bcbf"
+     ],
+     [
+      "Verde Silver",
+      "#8b9387"
+     ],
+     [
+      "Sonoran Brown",
+      "#5b4535"
+     ],
+     [
+      "Nautical Blue",
+      "#1f2f4f"
+     ],
+     [
+      "MANUFAKTUR Alpine Grey",
+      "#a8adae"
+     ],
+     [
+      "MANUFAKTUR Patagonia Red",
+      "#7e1a20"
+     ],
+     [
+      "MANUFAKTUR Moonlight White",
+      "#e9e8e2"
+     ]
+    ],
+    "eqe": [
+     [
+      "MANUFAKTUR Moonlight White",
+      "#e9e8e2"
+     ],
+     [
+      "MANUFAKTUR Patagonia Red",
+      "#7e1a20"
+     ],
+     [
+      "Obsidian Black",
+      "#1c1d21"
+     ],
+     [
+      "Polar White",
+      "#f3f3f0"
+     ],
+     [
+      "Sonoran Brown",
+      "#5b4535"
+     ],
+     [
+      "Twilight Blue",
+      "#1e2a44"
+     ],
+     [
+      "MANUFAKTUR Alpine Grey",
+      "#a8adae"
+     ],
+     [
+      "Selenite Grey",
+      "#6c6e70"
+     ]
+    ],
+    "maybach": [
+     [
+      "Obsidian Black / Moonlight White",
+      "#e9e8e2",
+      "#1c1d21"
+     ],
+     [
+      "Kalahari Gold / Rubellite Red",
+      "#6a1622",
+      "#b49a6a"
+     ],
+     [
+      "Mojave Silver / Onyx Black",
+      "#121212",
+      "#a9a59b"
+     ],
+     [
+      "Mojave Silver",
+      "#a9a59b"
+     ],
+     [
+      "Emerald Green",
+      "#1f4a3a"
+     ],
+     [
+      "Selenite Grey",
+      "#6c6e70"
+     ],
+     [
+      "Obsidian Black",
+      "#1c1d21"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "id": "cla-sedan",
+     "name": "CLA סדאן",
+     "body": "sedan",
+     "pal": "cle",
+     "new": 1,
+     "v": [
+      [
+       "CLA 220 Hybrid",
+       "H",
+       null,
+       null,
+       null,
+       43900
+      ],
+      [
+       "CLA 250+ Electric",
+       "E",
+       null,
+       null,
+       null,
+       47950
+      ],
+      [
+       "CLA 350 4MATIC Electric",
+       "E",
+       null,
+       null,
+       null,
+       50500
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/cla/sedan"
+    },
+    {
+     "id": "cla-coupe",
+     "name": "CLA קופה",
+     "body": "sedan",
+     "pal": "cle",
+     "v": [
+      [
+       "CLA 250",
+       "P",
+       null,
+       null,
+       null,
+       42750
+      ],
+      [
+       "CLA 250 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       44750
+      ],
+      [
+       "AMG CLA 35",
+       "P",
+       null,
+       null,
+       null,
+       56600
+      ],
+      [
+       "AMG CLA 45 S",
+       "P",
+       null,
+       null,
+       null,
+       67550
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/cla/coupe"
+    },
+    {
+     "id": "c-class",
+     "name": "C-Class סדאן",
+     "body": "sedan",
+     "pal": "def",
+     "v": [
+      [
+       "C 300",
+       "P",
+       null,
+       null,
+       null,
+       49650
+      ],
+      [
+       "C 300 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       51650
+      ],
+      [
+       "AMG C 43",
+       "P",
+       null,
+       null,
+       null,
+       64150
+      ],
+      [
+       "AMG C 63 S E PERFORMANCE",
+       "H",
+       null,
+       null,
+       null,
+       88000
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/c-class/sedan"
+    },
+    {
+     "id": "e-class",
+     "name": "E-Class סדאן",
+     "body": "sedan",
+     "pal": "eclass",
+     "v": [
+      [
+       "E 350",
+       "P",
+       null,
+       null,
+       null,
+       65200
+      ],
+      [
+       "E 350 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       67700
+      ],
+      [
+       "E 450 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       73700
+      ],
+      [
+       "AMG E 53 Hybrid",
+       "H",
+       null,
+       null,
+       null,
+       91100
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/e-class/sedan"
+    },
+    {
+     "id": "e-class-wagon",
+     "name": "E-Class סטיישן",
+     "body": "wagon",
+     "pal": "eclass",
+     "v": [
+      [
+       "E 450 4MATIC All-Terrain",
+       "P",
+       null,
+       null,
+       null,
+       80000
+      ],
+      [
+       "AMG E 53 Hybrid Wagon",
+       "H",
+       null,
+       null,
+       null,
+       95200
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/e-class/wagon"
+    },
+    {
+     "id": "eqe-sedan",
+     "name": "EQE סדאן",
+     "body": "sedan",
+     "pal": "eqe",
+     "v": [
+      [
+       "EQE 320+",
+       "E",
+       null,
+       null,
+       null,
+       64950
+      ],
+      [
+       "EQE 320 4MATIC",
+       "E",
+       null,
+       null,
+       null,
+       67450
+      ],
+      [
+       "AMG EQE",
+       "E",
+       null,
+       null,
+       null,
+       96600
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/eqe/sedan"
+    },
+    {
+     "id": "eqs-sedan",
+     "name": "EQS סדאן",
+     "body": "sedan",
+     "pal": "eqe",
+     "v": [
+      [
+       "EQS 450+",
+       "E",
+       null,
+       null,
+       null,
+       101450
+      ],
+      [
+       "EQS 500 4MATIC",
+       "E",
+       null,
+       null,
+       null,
+       104450
+      ],
+      [
+       "EQS 580 4MATIC",
+       "E",
+       null,
+       null,
+       null,
+       123900
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/eqs/sedan"
+    },
+    {
+     "id": "s-class",
+     "name": "S-Class סדאן",
+     "body": "sedan",
+     "pal": "def",
+     "v": [
+      [
+       "S 500 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       112550
+      ],
+      [
+       "S 580 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       134600
+      ],
+      [
+       "S 580e 4MATIC",
+       "H",
+       null,
+       null,
+       null,
+       134600
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/s-class/sedan"
+    },
+    {
+     "id": "maybach-s",
+     "name": "מייבך S-Class",
+     "body": "sedan",
+     "pal": "maybach",
+     "v": [
+      [
+       "Mercedes-Maybach S 580 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       210200
+      ],
+      [
+       "Mercedes-Maybach S 680 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       247450
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/maybach-s-class/sedan"
+    },
+    {
+     "id": "gla",
+     "name": "GLA",
+     "body": "suv",
+     "pal": "compact",
+     "new": 1,
+     "v": [
+      [
+       "GLA 250",
+       "P"
+      ],
+      [
+       "GLA 250 4MATIC",
+       "P"
+      ],
+      [
+       "AMG GLA 35",
+       "P"
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/gla/suv"
+    },
+    {
+     "id": "glb",
+     "name": "GLB",
+     "body": "suv",
+     "pal": "compact",
+     "v": [
+      [
+       "GLB 250",
+       "P",
+       null,
+       null,
+       null,
+       43800
+      ],
+      [
+       "GLB 250 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       45800
+      ],
+      [
+       "AMG GLB 35",
+       "P",
+       null,
+       null,
+       null,
+       60600
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/glb/suv"
+    },
+    {
+     "id": "eqb",
+     "name": "EQB",
+     "body": "suv",
+     "pal": "compact",
+     "v": [
+      [
+       "EQB 250+",
+       "E",
+       null,
+       null,
+       null,
+       53050
+      ],
+      [
+       "EQB 300 4MATIC",
+       "E",
+       null,
+       null,
+       null,
+       57200
+      ],
+      [
+       "EQB 350 4MATIC",
+       "E",
+       null,
+       null,
+       null,
+       60850
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/eqb/suv"
+    },
+    {
+     "id": "glc",
+     "name": "GLC",
+     "body": "suv",
+     "pal": "glc",
+     "v": [
+      [
+       "GLC 300",
+       "P",
+       null,
+       null,
+       null,
+       52400
+      ],
+      [
+       "GLC 300 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       54400
+      ],
+      [
+       "GLC 350e 4MATIC",
+       "H",
+       null,
+       null,
+       null,
+       62700
+      ],
+      [
+       "AMG GLC 53 4MATIC+",
+       "P",
+       null,
+       null,
+       null,
+       69900
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/glc/suv"
+    },
+    {
+     "id": "glc-electric",
+     "name": "GLC חשמלי",
+     "body": "suv",
+     "pal": "glc",
+     "new": 1,
+     "v": [
+      [
+       "GLC 400 4MATIC Electric",
+       "E",
+       null,
+       null,
+       null,
+       63500
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/glc/suv-bev"
+    },
+    {
+     "id": "glc-coupe",
+     "name": "GLC קופה",
+     "body": "suv",
+     "pal": "glc",
+     "v": [
+      [
+       "GLC 300 4MATIC Coupe",
+       "P",
+       null,
+       null,
+       null,
+       62950
+      ],
+      [
+       "AMG GLC 53 4MATIC+ Coupe",
+       "P",
+       null,
+       null,
+       null,
+       75900
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/glc/coupe"
+    },
+    {
+     "id": "gle",
+     "name": "GLE",
+     "body": "suv",
+     "pal": "gle",
+     "v": [
+      [
+       "GLE 350 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       68400
+      ],
+      [
+       "GLE 450 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       74800
+      ],
+      [
+       "GLE 500e 4MATIC",
+       "H",
+       null,
+       null,
+       null,
+       81000
+      ],
+      [
+       "GLE 580 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       96300
+      ],
+      [
+       "AMG GLE 53 Hybrid",
+       "H",
+       null,
+       null,
+       null,
+       97000
+      ],
+      [
+       "AMG GLE 63 S 4MATIC+",
+       "P",
+       null,
+       null,
+       null,
+       137100
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/gle/suv"
+    },
+    {
+     "id": "gle-coupe",
+     "name": "GLE קופה",
+     "body": "suv",
+     "pal": "gle",
+     "v": [
+      [
+       "GLE 450 4MATIC Coupe",
+       "P",
+       null,
+       null,
+       null,
+       81200
+      ],
+      [
+       "AMG GLE 53 Hybrid Coupe",
+       "H",
+       null,
+       null,
+       null,
+       98000
+      ],
+      [
+       "AMG GLE 63 S 4MATIC+ Coupe",
+       "P",
+       null,
+       null,
+       null,
+       139100
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/gle/coupe"
+    },
+    {
+     "id": "eqe-suv",
+     "name": "EQE SUV",
+     "body": "suv",
+     "pal": "eqe",
+     "v": [
+      [
+       "EQE 320+ SUV",
+       "E",
+       null,
+       null,
+       null,
+       64950
+      ],
+      [
+       "EQE 320 4MATIC SUV",
+       "E",
+       null,
+       null,
+       null,
+       67450
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/eqe/suv"
+    },
+    {
+     "id": "eqs-suv",
+     "name": "EQS SUV",
+     "body": "suv",
+     "pal": "eqe",
+     "v": [
+      [
+       "EQS 400 4MATIC SUV",
+       "E",
+       null,
+       null,
+       null,
+       89950
+      ],
+      [
+       "EQS 550 4MATIC SUV",
+       "E",
+       null,
+       null,
+       null,
+       112450
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/eqs/suv"
+    },
+    {
+     "id": "gls",
+     "name": "GLS",
+     "body": "suv",
+     "pal": "gle",
+     "v": [
+      [
+       "GLS 450 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       93950
+      ],
+      [
+       "GLS 580 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       120950
+      ],
+      [
+       "AMG GLS 63",
+       "P"
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/gls/suv"
+    },
+    {
+     "id": "g-class",
+     "name": "G-Class",
+     "body": "suv",
+     "pal": "def",
+     "v": [
+      [
+       "G 550",
+       "P",
+       null,
+       null,
+       null,
+       153900
+      ],
+      [
+       "G 580 Electric",
+       "E",
+       null,
+       null,
+       null,
+       163750
+      ],
+      [
+       "AMG G 63",
+       "P",
+       null,
+       null,
+       null,
+       198750
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/g-class/suv"
+    },
+    {
+     "id": "maybach-gls",
+     "name": "מייבך GLS",
+     "body": "suv",
+     "pal": "maybach",
+     "v": [
+      [
+       "Mercedes-Maybach GLS 680",
+       "P",
+       null,
+       null,
+       null,
+       185000
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/maybach-gls/suv"
+    },
+    {
+     "id": "maybach-eqs-suv",
+     "name": "מייבך EQS SUV",
+     "body": "suv",
+     "pal": "maybach",
+     "v": [
+      [
+       "Mercedes-Maybach EQS 680 SUV",
+       "E",
+       null,
+       null,
+       null,
+       180000
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv"
+    },
+    {
+     "id": "cle-coupe",
+     "name": "CLE קופה",
+     "body": "coupe",
+     "pal": "cle",
+     "v": [
+      [
+       "CLE 300 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       60900
+      ],
+      [
+       "CLE 450 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       70500
+      ],
+      [
+       "AMG CLE 53",
+       "P",
+       null,
+       null,
+       null,
+       77400
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/cle/coupe"
+    },
+    {
+     "id": "cle-cabriolet",
+     "name": "CLE קבריולט",
+     "body": "convertible",
+     "pal": "cle",
+     "v": [
+      [
+       "CLE 300 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       69400
+      ],
+      [
+       "CLE 450 4MATIC",
+       "P",
+       null,
+       null,
+       null,
+       78900
+      ],
+      [
+       "AMG CLE 53",
+       "P",
+       null,
+       null,
+       null,
+       85700
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/cle/cabriolet"
+    },
+    {
+     "id": "amg-gt",
+     "name": "AMG GT קופה",
+     "body": "sport",
+     "pal": "cle",
+     "v": [
+      [
+       "AMG GT 43",
+       "P",
+       null,
+       null,
+       null,
+       108850
+      ],
+      [
+       "AMG GT 55",
+       "P",
+       null,
+       null,
+       null,
+       137450
+      ],
+      [
+       "AMG GT 63",
+       "P",
+       null,
+       null,
+       null,
+       184000
+      ],
+      [
+       "AMG GT 63 PRO 4MATIC+",
+       "P",
+       null,
+       null,
+       null,
+       205000
+      ],
+      [
+       "AMG GT 63 S E PERFORMANCE",
+       "H",
+       null,
+       null,
+       null,
+       205000
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-2-door/mercedes-amg-gt-2-door-coupe"
+    },
+    {
+     "id": "amg-gt-4door",
+     "name": "AMG GT קופה 4 דלתות",
+     "body": "sedan",
+     "pal": "cle",
+     "v": [
+      [
+       "AMG GT 43 4-door",
+       "P",
+       null,
+       null,
+       null,
+       102100
+      ],
+      [
+       "AMG GT 53 4-door",
+       "P",
+       null,
+       null,
+       null,
+       113000
+      ],
+      [
+       "AMG GT 55 4-door",
+       "P",
+       null,
+       null,
+       null,
+       145000
+      ],
+      [
+       "AMG GT 63 4-door",
+       "P",
+       null,
+       null,
+       null,
+       158350
+      ],
+      [
+       "AMG GT 63 S E PERFORMANCE 4-door",
+       "H",
+       null,
+       null,
+       null,
+       200500
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-4-door/mercedes-amg-gt-4-door-coupe"
+    },
+    {
+     "id": "sl",
+     "name": "SL רודסטר",
+     "body": "convertible",
+     "pal": "cle",
+     "v": [
+      [
+       "AMG SL 43",
+       "P",
+       null,
+       null,
+       null,
+       114900
+      ],
+      [
+       "AMG SL 55",
+       "P",
+       null,
+       null,
+       null,
+       147750
+      ],
+      [
+       "AMG SL 63",
+       "P",
+       null,
+       null,
+       null,
+       190500
+      ],
+      [
+       "Mercedes-Maybach SL 680 Monogram",
+       "P",
+       null,
+       null,
+       null,
+       225900
+      ]
+     ],
+     "page": "https://www.mbusa.com/en/vehicles/class/sl/roadster"
+    }
+   ]
+  },
+  "porsche": {
+   "name": "Porsche",
+   "tagline": "911, טייקאן, פנמרה, מאקאן וקאיין — כל גרסה עם הספק, תאוצה ומהירות.",
+   "src": "https://www.porsche.com/usa/models",
+   "palettes": {
+    "p911": [
+     [
+      "White",
+      "#f4f4f1"
+     ],
+     [
+      "Black",
+      "#0d0d0d"
+     ],
+     [
+      "Guards Red",
+      "#c8102e"
+     ],
+     [
+      "Racing Yellow",
+      "#f2c500"
+     ],
+     [
+      "Jet Black Metallic",
+      "#1d1e22"
+     ],
+     [
+      "GT Silver Metallic",
+      "#a9abad"
+     ],
+     [
+      "Ice Grey Metallic",
+      "#8a8f92"
+     ],
+     [
+      "Gentian Blue Metallic",
+      "#1e2e66"
+     ],
+     [
+      "Carmine Red",
+      "#9c0f1f"
+     ],
+     [
+      "Shark Blue",
+      "#2a5bd7"
+     ],
+     [
+      "Arctic Grey",
+      "#aeb1b0"
+     ],
+     [
+      "Lugano Blue",
+      "#3e7fd0"
+     ],
+     [
+      "Slate Grey Neo",
+      "#6f7173"
+     ],
+     [
+      "Aventurine Green Metallic",
+      "#2e4c3e"
+     ]
+    ],
+    "ptay": [
+     [
+      "White",
+      "#f4f4f1"
+     ],
+     [
+      "Black",
+      "#0d0d0d"
+     ],
+     [
+      "Jet Black Metallic",
+      "#1d1e22"
+     ],
+     [
+      "Ice Grey Metallic",
+      "#8a8f92"
+     ],
+     [
+      "Volcano Grey Metallic",
+      "#5b5d5f"
+     ],
+     [
+      "Frozen Blue Metallic",
+      "#9cb7cf"
+     ],
+     [
+      "Neptune Blue",
+      "#5c8aa6"
+     ],
+     [
+      "Gentian Blue Metallic",
+      "#1e2e66"
+     ],
+     [
+      "Carmine Red",
+      "#9c0f1f"
+     ],
+     [
+      "Provence",
+      "#9a96b8"
+     ],
+     [
+      "Frozen Berry Metallic",
+      "#c38b9e"
+     ]
+    ],
+    "psuv": [
+     [
+      "White",
+      "#f4f4f1"
+     ],
+     [
+      "Black",
+      "#0d0d0d"
+     ],
+     [
+      "Jet Black Metallic",
+      "#1d1e22"
+     ],
+     [
+      "Arctic Grey",
+      "#aeb1b0"
+     ],
+     [
+      "Quarzite Grey Metallic",
+      "#8c8e8c"
+     ],
+     [
+      "Chromite Black Metallic",
+      "#2a2b2d"
+     ],
+     [
+      "Cashmere Beige Metallic",
+      "#c9b79c"
+     ],
+     [
+      "Algarve Blue Metallic",
+      "#2b5f8e"
+     ],
+     [
+      "Montego Blue Metallic",
+      "#2c3e57"
+     ],
+     [
+      "Carmine Red",
+      "#9c0f1f"
+     ],
+     [
+      "Papaya Metallic",
+      "#e07a2f"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "id": "911",
+     "name": "911 קופה",
+     "body": "sport",
+     "pal": "p911",
+     "new": 1,
+     "v": [
+      [
+       "911 Carrera",
+       "P",
+       388,
+       3.9,
+       295,
+       135500
+      ],
+      [
+       "911 Carrera T",
+       "P",
+       388,
+       4.3,
+       295,
+       148000
+      ],
+      [
+       "911 Carrera S",
+       "P",
+       473,
+       3.3,
+       307,
+       156200
+      ],
+      [
+       "911 Carrera 4S",
+       "P",
+       473,
+       3.3,
+       307,
+       164500
+      ],
+      [
+       "911 Carrera S MT Package (חדש)",
+       "P",
+       473,
+       3.9,
+       307,
+       167100
+      ],
+      [
+       "911 Carrera GTS",
+       "P",
+       532,
+       2.9,
+       312,
+       181000
+      ],
+      [
+       "911 Carrera 4 GTS",
+       "P",
+       532,
+       2.9,
+       312,
+       189300
+      ],
+      [
+       "911 Targa 4S",
+       "P",
+       473,
+       3.5,
+       307,
+       180200
+      ],
+      [
+       "911 Targa 4 GTS",
+       "P",
+       532,
+       3.0,
+       312,
+       203300
+      ],
+      [
+       "911 GT3",
+       "P",
+       502,
+       3.2,
+       311,
+       235800
+      ],
+      [
+       "911 GT3 Touring",
+       "P",
+       502,
+       3.7,
+       312,
+       235800
+      ],
+      [
+       "911 Spirit 70",
+       "P",
+       532,
+       3.0,
+       312,
+       254300
+      ],
+      [
+       "911 Turbo S",
+       "P",
+       701,
+       2.4,
+       322,
+       270300
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1485/61bca64942/model-9921s2-side-shot_a15913de913b4203ae6d23366d67adae.png/m/5000x1485/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "911-cabriolet",
+     "name": "911 קבריולט",
+     "body": "convertible",
+     "pal": "p911",
+     "new": 1,
+     "v": [
+      [
+       "911 Carrera Cabriolet",
+       "P",
+       388,
+       4.1,
+       291,
+       149400
+      ],
+      [
+       "911 Carrera T Cabriolet",
+       "P",
+       388,
+       4.5,
+       293,
+       161900
+      ],
+      [
+       "911 Carrera S Cabriolet",
+       "P",
+       473,
+       3.5,
+       307,
+       170100
+      ],
+      [
+       "911 Carrera 4S Cabriolet",
+       "P",
+       473,
+       3.5,
+       307,
+       178400
+      ],
+      [
+       "911 Carrera S Cabriolet MT Package (חדש)",
+       "P",
+       473,
+       4.1,
+       307,
+       181000
+      ],
+      [
+       "911 Carrera GTS Cabriolet",
+       "P",
+       532,
+       3.0,
+       312,
+       194900
+      ],
+      [
+       "911 Carrera 4 GTS Cabriolet",
+       "P",
+       532,
+       3.0,
+       312,
+       203300
+      ],
+      [
+       "911 GT3 S/C",
+       "P",
+       502,
+       3.7,
+       312,
+       273000
+      ],
+      [
+       "911 Turbo S Cabriolet",
+       "P",
+       701,
+       2.5,
+       322,
+       284300
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1485/6d8a934ea3/model-9923s2-side-shot_249c52d5540c486dae73dd55cd4eb07e.png/m/5000x1485/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "718",
+     "name": "718 קיימן / בוקסטר",
+     "body": "sport",
+     "pal": "p911",
+     "v": [
+      [
+       "718 Cayman",
+       "P"
+      ],
+      [
+       "718 Boxster",
+       "P"
+      ],
+      [
+       "718 Cayman GTS 4.0",
+       "P"
+      ],
+      [
+       "718 Boxster GTS 4.0",
+       "P"
+      ],
+      [
+       "718 Cayman GT4 RS",
+       "P"
+      ],
+      [
+       "718 Spyder RS",
+       "P"
+      ]
+     ],
+     "note": "לא מופיע באתר האמריקאי; עדיין מופיע בחלק מהשווקים. יש לבדוק זמינות מול היבואן.",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "taycan",
+     "name": "טייקאן",
+     "body": "sedan",
+     "pal": "ptay",
+     "v": [
+      [
+       "Taycan",
+       "E",
+       402,
+       4.5,
+       230,
+       111900
+      ],
+      [
+       "Taycan 4",
+       "E",
+       402,
+       4.4,
+       null,
+       116000
+      ],
+      [
+       "Taycan 4S",
+       "E",
+       536,
+       3.5,
+       249,
+       131800
+      ],
+      [
+       "Taycan GTS",
+       "E",
+       690,
+       3.1,
+       249,
+       157000
+      ],
+      [
+       "Taycan Turbo",
+       "E",
+       871,
+       2.5,
+       261,
+       184600
+      ],
+      [
+       "Taycan Turbo S",
+       "E",
+       938,
+       2.3,
+       261,
+       221400
+      ],
+      [
+       "Taycan Turbo GT",
+       "E",
+       1019,
+       2.2,
+       290,
+       243700
+      ],
+      [
+       "Taycan Turbo GT Weissach",
+       "E",
+       1019,
+       2.1,
+       306,
+       243700
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1390/cbb6569be9/model-y1adj1-side-shot_e1c0e39dcd7444bd81e1ffbac43285a0.png/m/5000x1390/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "panamera",
+     "name": "פנמרה",
+     "body": "sedan",
+     "pal": "ptay",
+     "v": [
+      [
+       "Panamera",
+       "P",
+       348,
+       5.0,
+       272,
+       113000
+      ],
+      [
+       "Panamera 4",
+       "P",
+       348,
+       4.7,
+       270,
+       120400
+      ],
+      [
+       "Panamera 4 E-Hybrid",
+       "H",
+       463,
+       3.9,
+       280,
+       127200
+      ],
+      [
+       "Panamera 4S E-Hybrid",
+       "H",
+       536,
+       3.5,
+       290,
+       139100
+      ],
+      [
+       "Panamera GTS",
+       "P",
+       493,
+       3.6,
+       303,
+       166900
+      ],
+      [
+       "Panamera Turbo E-Hybrid",
+       "H",
+       670,
+       3.0,
+       315,
+       207900
+      ],
+      [
+       "Panamera Turbo S E-Hybrid",
+       "H",
+       771,
+       2.8,
+       325,
+       245200
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1393/9133725134/model-yaadz1-side-shot_dae3358f87054b4bab88c6b67823c689.png/m/5000x1393/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "macan",
+     "name": "מאקאן",
+     "body": "suv",
+     "pal": "psuv",
+     "v": [
+      [
+       "Macan",
+       "P",
+       261,
+       6.0,
+       232,
+       65400
+      ],
+      [
+       "Macan T",
+       "P",
+       261,
+       5.8,
+       232,
+       71100
+      ],
+      [
+       "Macan S",
+       "P",
+       375,
+       4.6,
+       259,
+       78900
+      ],
+      [
+       "Macan GTS",
+       "P",
+       434,
+       4.3,
+       272,
+       94200
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1759/6fdbad6fdc/model-95bbv1-2026-side-shot_92a196907ebe4d70a73c2151852d954c.png/m/5000x1759/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "macan-electric",
+     "name": "מאקאן חשמלי",
+     "body": "suv",
+     "pal": "psuv",
+     "v": [
+      [
+       "Macan Electric",
+       "E",
+       355,
+       5.4,
+       220,
+       80300
+      ],
+      [
+       "Macan 4 Electric",
+       "E",
+       402,
+       4.9,
+       220,
+       84000
+      ],
+      [
+       "Macan 4S Electric",
+       "E",
+       509,
+       3.9,
+       240,
+       89900
+      ],
+      [
+       "Macan GTS Electric",
+       "E",
+       563,
+       3.6,
+       249,
+       105300
+      ],
+      [
+       "Macan Turbo Electric",
+       "E",
+       630,
+       3.1,
+       261,
+       112700
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1705/4133d54547/model-xabdc1-side-shot_a1f58711408346f4b85f9e4bcbe7dee4.png/m/5000x1705/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "cayenne",
+     "name": "קאיין",
+     "body": "suv",
+     "pal": "psuv",
+     "v": [
+      [
+       "Cayenne",
+       "P",
+       348,
+       5.7,
+       248,
+       89900
+      ],
+      [
+       "Cayenne E-Hybrid",
+       "H",
+       463,
+       4.6,
+       254,
+       103100
+      ],
+      [
+       "Cayenne S",
+       "P",
+       468,
+       4.7,
+       274,
+       108300
+      ],
+      [
+       "Cayenne S E-Hybrid",
+       "H",
+       512,
+       4.4,
+       262,
+       111600
+      ],
+      [
+       "Cayenne GTS",
+       "P",
+       493,
+       4.4,
+       275,
+       132400
+      ],
+      [
+       "Cayenne Turbo E-Hybrid",
+       "H",
+       729,
+       3.5,
+       295,
+       164500
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1795/39b993592c/model-9yabj1-side-shot_4f6a64c3e0b648eea3e0df876fc3e5bc.png/m/5000x1795/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "cayenne-coupe",
+     "name": "קאיין קופה",
+     "body": "suv",
+     "pal": "psuv",
+     "v": [
+      [
+       "Cayenne Coupe",
+       "P",
+       348,
+       5.4,
+       248,
+       95100
+      ],
+      [
+       "Cayenne E-Hybrid Coupe",
+       "H",
+       463,
+       4.6,
+       254,
+       107300
+      ],
+      [
+       "Cayenne S Coupe",
+       "P",
+       468,
+       4.4,
+       274,
+       114900
+      ],
+      [
+       "Cayenne S E-Hybrid Coupe",
+       "H",
+       512,
+       4.4,
+       262,
+       117100
+      ],
+      [
+       "Cayenne GTS Coupe",
+       "P",
+       493,
+       4.2,
+       275,
+       137100
+      ],
+      [
+       "Cayenne Turbo E-Hybrid Coupe",
+       "H",
+       729,
+       3.5,
+       295,
+       169100
+      ],
+      [
+       "Cayenne Turbo GT",
+       "P",
+       650,
+       3.1,
+       306,
+       214800
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1744/640fd40aa7/model-9ybbj1-side-shot_1d08f39e425d4bc8a242fa43bc9ab586.png/m/5000x1744/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    },
+    {
+     "id": "cayenne-electric",
+     "name": "קאיין חשמלי",
+     "body": "suv",
+     "pal": "psuv",
+     "new": 1,
+     "v": [
+      [
+       "Cayenne Electric",
+       "E",
+       435,
+       4.5,
+       230,
+       109000
+      ],
+      [
+       "Cayenne S Electric",
+       "E",
+       657,
+       3.6,
+       249,
+       126300
+      ],
+      [
+       "Cayenne Turbo Electric",
+       "E",
+       1139,
+       2.4,
+       261,
+       163000
+      ],
+      [
+       "Cayenne Coupe Electric",
+       "E",
+       435,
+       4.5,
+       230,
+       113800
+      ],
+      [
+       "Cayenne S Coupe Electric",
+       "E",
+       657,
+       3.6,
+       249,
+       131200
+      ],
+      [
+       "Cayenne Turbo Coupe Electric",
+       "E",
+       1139,
+       2.4,
+       261,
+       168000
+      ]
+     ],
+     "img": "https://images.porsche.com/f/285489813253582/5000x1795/5743da1e90/model-x1abb1-side-shot.png/m/5000x1795/smart/filters:format(avif)",
+     "page": "https://www.porsche.com/usa/models"
+    }
+   ]
+  }
+ }
+}

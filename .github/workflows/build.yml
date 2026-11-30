@@ -1,0 +1,58 @@
+name: Fetch images and publish
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/catalog.json', 'index.html', 'scripts/**', '.github/workflows/**']
+  schedule:
+    - cron: '30 6 2 * *'   # monthly safety run
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-download all photos'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Download official photos
+        run: node scripts/fetch-images.mjs ${{ inputs.force && '--force' || '' }}
+      - name: Save photos to the repository
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add images data/images.json
+          git diff --cached --quiet || git commit -m "Update official photos [skip ci]"
+          git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: image-report
+          path: image-report.txt
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
