@@ -103,7 +103,7 @@
  },
  "bmw-ix3": {
   "file": "images/bmw-ix3.webp",
-  "src": "https://bmw.scene7.com/is/image/BMW/na5_digital_cockpit_personalize_1920_1024_fb?qlt=80&wid=1024&fmt=webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/DI26_000385691-2:3to2?fmt=webp-alpha&wid=1119&fit=constrain%2C1",
   "page": "https://www.bmw.co.uk/en/all-models/x-models/ix3/bmw-ix3.html",
   "fetched": "2026-12-01"
  },
@@ -301,7 +301,7 @@
  },
  "mercedes-amg-gt-4door": {
   "file": "images/mercedes-amg-gt-4door.webp",
-  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/amg-gt-class/amg-gt-4-dr/byo-options/2027-AMG-GT-4DR-COUPE-HC-03.jpg",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/amg-gt-class/amg-gt-4-dr/byo-options/2027-AMG-GT-4DR-COUPE-HC-02.jpg",
   "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-4-door/mercedes-amg-gt-4-door-coupe",
   "fetched": "2026-12-01"
  },
