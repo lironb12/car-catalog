@@ -12,6 +12,10 @@ on:
         description: 'Re-download all photos'
         type: boolean
         default: false
+      only:
+        description: 'Only models whose key starts with (e.g. bmw-)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -30,13 +34,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Install headless browser
+        run: |
+          npm init -y >/dev/null
+          npm i --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
       - name: Download official photos
-        timeout-minutes: 25
-        run: node scripts/fetch-images.mjs ${{ inputs.force && '--force' || '' }}
+        timeout-minutes: 30
+        run: node scripts/fetch-images.mjs ${{ inputs.force && '--force' || '' }} ${{ inputs.only && format('--only={0}', inputs.only) || '' }}
       - name: Save photos to the repository
         run: |
           git config user.name "catalog-bot"
           git config user.email "catalog-bot@users.noreply.github.com"
+          rm -f package.json package-lock.json
           git add images data/images.json
           git diff --cached --quiet || git commit -m "Update official photos [skip ci]"
           git push
