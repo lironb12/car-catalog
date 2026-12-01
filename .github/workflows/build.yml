@@ -31,6 +31,7 @@ jobs:
         with:
           node-version: 20
       - name: Download official photos
+        timeout-minutes: 25
         run: node scripts/fetch-images.mjs ${{ inputs.force && '--force' || '' }}
       - name: Save photos to the repository
         run: |

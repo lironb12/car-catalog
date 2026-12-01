@@ -14,7 +14,7 @@ try { man = JSON.parse(await fs.readFile('data/images.json', 'utf8')); } catch {
 const extOf = ct => ct.includes('png') ? 'png' : ct.includes('webp') ? 'webp' : ct.includes('avif') ? 'avif' : 'jpg';
 
 async function ogImage(page) {
-  const r = await fetch(page, { headers: { ...H, Accept: 'text/html' }, redirect: 'follow' });
+  const r = await fetch(page, { headers: { ...H, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(25000) });
   if (!r.ok) throw new Error(`page ${r.status}`);
   const html = await r.text();
   const pick = re => { const m = html.match(re); return m && m[1].replace(/&amp;/g, '&'); };
@@ -30,7 +30,7 @@ async function download(url, base) {
   let last;
   for (const u of tries) {
     try {
-      const r = await fetch(u, { headers: H, redirect: 'follow' });
+      const r = await fetch(u, { headers: H, redirect: 'follow', signal: AbortSignal.timeout(45000) });
       const ct = r.headers.get('content-type') || '';
       if (!r.ok || !ct.startsWith('image/')) { last = new Error(`img ${r.status} ${ct}`); continue; }
       const buf = Buffer.from(await r.arrayBuffer());
@@ -48,6 +48,7 @@ const report = [];
 for (const [b, B] of Object.entries(cat.brands)) {
   for (const l of B.lines) {
     const key = `${b}-${l.id}`;
+    console.log('…', key);
     if (man[key] && !force) continue;
     try {
       const src = l.img || (l.page ? await ogImage(l.page) : null);
