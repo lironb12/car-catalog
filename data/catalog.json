@@ -686,7 +686,7 @@
       ]
      ],
      "page": "https://www.bmw.co.uk/en/all-models/x-models/ix3/bmw-ix3.html",
-     "skip": 1
+     "pickTop": true
     },
     {
      "id": "x4",
@@ -2013,7 +2013,7 @@
       ]
      ],
      "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-4-door/mercedes-amg-gt-4-door-coupe",
-     "skip": 1
+     "pickTop": true
     },
     {
      "id": "sl",
