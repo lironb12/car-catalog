@@ -1,1 +1,368 @@
-{}
+{
+ "bmw-1-series": {
+  "file": "images/bmw-1-series.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/f70_ice_design-positioning:16to7?fmt=webp-alpha&wid=1919&fit=constrain%2C1",
+  "page": "https://www.bmw.co.uk/en/all-models/1-series/1-series-5doors/bmw-1-series.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-2-coupe": {
+  "file": "images/bmw-2-coupe.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g42_stage:16to7?fmt=webp-alpha&wid=1919&fit=constrain%2C1",
+  "page": "https://www.bmw.co.uk/en/all-models/2-series/2-series-coupe/bmw-2-series-coupe.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-2-gran-coupe": {
+  "file": "images/bmw-2-gran-coupe.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/f74_ice_stage_dsk_fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/2-series/gran-coupe/bmw-2-series-gran-coupe.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-3-sedan": {
+  "file": "images/bmw-3-sedan.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/bmw-3-series-driving-dynamics-driving-pleasure-fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/3-series/saloon/bmw-3-series-saloon.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-3-touring": {
+  "file": "images/bmw-3-touring.webp",
+  "src": "https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-7331sBgrfZ7dWcsnvzIc1QrO2kOHUtWPfbYfvKsd10tNWuR5Eiyr6ktMLWZnZ9cvRDyechwfUt4fXEv7HL3hAtUD6JdoVKjfbYAK3rhgcvSWPox1qjn3DXYuqPlB9%25UxJN4chIoKGTWqDnvzBoxMuO30eiR0qIjAxpXNCpLX0NDPoxhXwt7b4gkVe7ncGs5Tn672mnVt0YgM1RzzcPrzSAcgBHKVZUYuzHMxBzchtgcJeqhes3o6MLoACAHhhJHFl7xpou%25KXCJBHSfWQlEC%25V1PaXzOfNEbnjXc10s9ODoJE4riIqHRscZwBL7wrxRtes2yZ857Mr1TRUgChZE85GvloRG4gp2XH5psv6jQ%25gx22YDafvKAjmqn12WGDyLOEjKdqTJIsHNyL3uBr%253YJdSeZfcmuzVMR1v0SkNh5EWhVA0ogsuoNF4HvrSg0Kc%252Gqz4WxfjpICcP81D6BexbUEqY6r89GsLmz6UiprJykaGw6ZuTaZptYRSaPP67m5Vnu%25",
+  "page": "https://www.bmw.co.uk/en/all-models/3-series/3-series-touring/3-series-touring-g21-ice-lci.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-i3": {
+  "file": "images/bmw-i3.webp",
+  "src": "https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-7331cqgv2Z7d%25i02uCaY3MuO2kemxaom3juMwQRrmmbt%25Pox1qjn3DXYuqPlB9%25UcX0%25lx2tme4Wx4gA%25%25cP81D2PkxbUEqjmP89GsLDQIUiprJqYDGw6ZuLmTptYRSJyh67m5Vu10YCygNWz3mlTv0PSayX324bXvTQdjc9mr3azDxiL6dnkq8wazzOALUdPnkIFJGzTOABKupksaFeWS6A%25pKMPVYFe9WhbNmKMPPo90yWafbHi4TPnb9%25wc36%25MiftxdYQ%25w178zmZgtECUkyU37slGATwoCrXpF3tNlZQ6KdAiXRaYWBA6Q5nmPeFFagOybMwrnvIT9hxZO2B3ioLXIjedwHJ8BDMzt%25Oeeqhk7f%25SMLoAC0tYhJHFlHaOou%25KX%25mdHSfWQNuB%25V1Pa0SsfNE2E7fgekuMQ3ReqKhN7DlMA8mz11Q53b0%25ltoVGqTMq07Z%25fc1QcvFffxbZUId4A89RIhNQShtNaQi2YIv%25L2RjnWt6vhJP%250Iix2tQkRDaw8GpcPrEeHf1FdKVZgNTVTQLwp7TVsgl6JzKGwgk2hLKozL1uxHD672FxFqIbMw1pf4oXQtUDCvSpKM4%25gXAnWhc972wsP05iyrQJ",
+  "page": "https://www.bmw.co.uk/en/all-models/3-series/saloon/bmw-i3-saloon.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-4-coupe": {
+  "file": "images/bmw-4-coupe.webp",
+  "src": "https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-733156fayVG6cBCojHRYmlDWLfV91KVZ0pEuTQLIrEi8sP05rTW7dnuLR2DqXtQmSocpmifG7QLl5w8jCzgaLtE6LVP2KVZPj2sTQLTKs8VNP05PRBPZbH8irTod9cvJ0llkIVhZ7dXABNIqab9FSrW1vNyXq2FgXAjHdJWv6jvA8vk2YDafaiojmqn1nv9DyLOEOhBqTJIs1TpL3uBrEPwJdSeZs3EuzVMRr0sSkNh5Z4hVA0ogRcGNF4HvmUx0Kc%252yKH4Wxfj0SKcP81D4PkxbUEqcbV89GsLxnNUiprJ8OaGw6ZuUIPptYRSGpW67m5Vp38YCygN6WYmlTv0JlwyX324uFtTQdjcSIL3azDxVy1dnkq8NTxzOALUP6XkIFJGbhTABKup9oRFeWS6iHgKMPVYw2OWhbNmtrgPo90y7awbHi4TCtY9%25wc3lRciftxdRXhw178z5ThtECUkg377slGAvHHCrXpF2VllZQ6KQknXRaYWa91Q5nmPniJagOybO%25snvIT9IJ4O2B3iBtVIjedwe7YBDMztMh0eqhk7hotMLoACoqphJHFlHLuou%25KX%25xsHSfWQf8X%25V1Pa0k9fNE2E7fgekuMQ3ReqKhGZIgMLWqr%25f1hFUnzj15K908l5w1pidlwPtUDVfiyXqiGtySE5CpLdFUi5z0z2aKk",
+  "page": "https://www.bmw.co.uk/en/all-models/4-series/coupe/bmw-4-series-coupe.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-4-gran-coupe": {
+  "file": "images/bmw-4-gran-coupe.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g26_ice_stage_dsk_fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/4-series/gran-coupe/bmw-4-series-gran-coupe.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-4-convertible": {
+  "file": "images/bmw-4-convertible.webp",
+  "src": "https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-733156fayVG6cBCojHRYmlDWLfV91KVZ0pEuTQLIrEi8sP05rTW7dnuLR2DqXtQmSxcsRifG7QLl5w8jCzojrtE6LVP2KVZPj2sTQLTKs8VNP05PRBcobH8irTod9cvJ0llkIVhZ7dXABNIqab9FSrW1vNyXq2FgXAjHxAmv6jvA8n62YDafaiojmqn1nv9DyLOEOhBqTJIs1TpL3uBrEPwJdSeZs3EuzVMRr0sSkNh5Z4hVA0ogRcGNF4HvmUx0Kc%252yKH4WxfjTy%25cP81D4VWxbUEqcbA89GsLx9NUiprJ8O0Gw6ZuUInptYRSGBb67m5Vp6PYCygN6dUmlTv0Yz1yX324mbyTQdjcSQ73azDxVWCdnkq8NeuzOALU03skIFJG4dUABKup9maFeWS6iHdKMPVYw%25gWhbNmtf2Po90y7DBbHi4TCR29%25wc3lO7iftxdXCyw178zQg8tECUkgaH7slGAvdHCrXpF2zllZQ6KjffXRaYWaAOQ5nmPniEagOybOwunvIT9IfrO2B3iBucIjedwe7NBDMztMCmeqhk7ho4MLoACoH7hJHFlHL6ou%25KX%25JSHSfWQf8r%25V1Pa1UQfNEbn4Ai10ts3D%25JE470jR5gswTobVgLtXpyBLagdQPBaCnTNU5QFe0Q3nF8vLId4PwTQLbpbSht9",
+  "page": "https://www.bmw.co.uk/en/all-models/4-series/4-series-cabrio/bmw-4-series-convertible.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-5-sedan": {
+  "file": "images/bmw-5-sedan.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g60_ice_stage_ext-loop-alternative_dsk_fb_de?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/5-series/saloon/bmw-5-series-saloon-overview.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-5-touring": {
+  "file": "images/bmw-5-touring.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g61_ice_touring_intro_dsk_fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/5-series/5-series-touring/bmw-5-series-touring-overview.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-i5": {
+  "file": "images/bmw-i5.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g60_bev_int-design-video-loop_dsk_fb-1_de?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/bmw-i/i5/bmw-i5-overview.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-7-series": {
+  "file": "images/bmw-7-series.webp",
+  "src": "https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-73315jAvmZ7dgMfPIRUQRqWHIBJeiJsZKduzHKCpLmSk%25uR4SqVo7nzuscCezL1rU30KEmrng3OYgM2SIRcPrTST5lkaKM4VtuMwNRjasSkNSZ5PkVA0ogoiQNF4HvHwa0Kc%252g7Q4WxfjvUqcP81D2qGxbUEqdYp89GsLzMmUiprJkhMGw6ZuA8JptYRSFUW67m5VpdRYCygN6uQmlTv0YxeyX324m8tTQdjcytf3azDxTSddnkq83VqzOALUdW5kIFJG4JxABKupczgFeWS6iynKMPVYwAWWhbNmt1zPo90y7EPbHi4TC7E9%25wc3Z%25Kiftxdt%259w178zs9TtECUk%25nL7slGAfWJCrXpF1YulZQ6KhfSXRaYWo0VQ5nHnzQhw8rtK4ew1p7LB9htE6GVc8U%25MfbYvdKOBDFRQgBbpT2aKhfXRTaDWZbQmSx6eeifGruLBkJnTNuiahtE61IXQa7GqPx%25aMpygDAM3aJkeYVo7D92kVDOdqQ53RpsBeayVOJx3w1pqSWvFSrW2vE",
+  "page": "https://www.bmw.co.uk/en/all-models/7-series/saloon/bmw-7-series-saloon.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-z4": {
+  "file": "images/bmw-z4.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g29-roadster_stage:16to7?fmt=webp-alpha&wid=1919&fit=constrain%2C1",
+  "page": "https://www.bmw.co.uk/en/all-models/z-series/z4-roadster/bmw-z4-roadster.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-x1": {
+  "file": "images/bmw-x1.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/u11-ice_stage:16to7?fmt=webp-alpha&wid=1919&fit=constrain%2C1",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/x1/bmw-x1.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-x2": {
+  "file": "images/bmw-x2.webp",
+  "src": "https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-733156fayVRP%25WatnqTJ9PtE6BmudhSId4k9VTCrmg0VoWNekx0CBfXRTmcG6Ys%25rt3K7gCoubfrmExHWp1Q8O4%25VimdeGId4epGNCrmCINWdzekxecvo6MLWo0CqXhFUykEEagdD4fXsnvzgYZMhO30BSUz7sYGO8snpLXS7UipUnW6hGw6ZuZoqptYRSRHx67m5V5GoYCygNgS%25mlTv0VliyX324NM%25TQdjc0X63azDx4A0dnkq8cFqzOALUxKrkIFJG7bWABKupC81FeWS6leuKMPVYFzeWhbNmK2MPo90yWQkbHi4TPge9%25wc3bp7iftxd9lJw178zmZetECUkyiz7slGAnW%25CrXpFOgilZQ6KIvVXRaYWB20Q5nmPqFEagOybLssnvIT9JxOO2B3iBPMIjedweCRBDMztMl0eqhk7hrgMLoACo0GhJHFlHQxou%25KX%25adHSfWQf1X%25V1Pa1SyfNEbnEV010s9OcNhE4riIx0RscZqZXsjoKNHOkvoub%25YgMjHS9u5Esr%25P6BFLr2btxpa2Crm7AaCil6J4s7dnu7Yld0Z2QmSAP672FxFqIbK",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/X2/bmw-x2-overview.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-x3": {
+  "file": "images/bmw-x3.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g45_ice_stage_dsk_fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/x3/bmw-x3.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-ix3": {
+  "file": "images/bmw-ix3.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/na5_digital_cockpit_personalize_1920_1024_fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/ix3/bmw-ix3.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-x4": {
+  "file": "images/bmw-x4.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/bmw-ix4-front-view-fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/suv/bmw-ix4.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-x5": {
+  "file": "images/bmw-x5.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g65_ice_exterior_rear_view_dsk_fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/suv/bmw-x5.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-x6": {
+  "file": "images/bmw-x6.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g06_stage:16to7?fmt=webp-alpha&wid=1919&fit=constrain%2C1",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/x6/bmw-x6.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-x7": {
+  "file": "images/bmw-x7.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g07_ice_stage:16to7?fmt=webp-alpha&wid=1919&fit=constrain%2C1",
+  "page": "https://www.bmw.co.uk/en/all-models/x-models/x7/bmw-x7.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-xm": {
+  "file": "images/bmw-xm.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/g09_stage_dsk_fb_ssv?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/m-models/xm/bmw-xm.html",
+  "fetched": "2026-12-01"
+ },
+ "bmw-ix": {
+  "file": "images/bmw-ix.webp",
+  "src": "https://bmw.scene7.com/is/image/BMW/i20_bev_stage_dsk_fb?qlt=80&wid=1024&fmt=webp",
+  "page": "https://www.bmw.co.uk/en/all-models/bmw-i/ix/bmw-ix.html",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-cla-sedan": {
+  "file": "images/mercedes-cla-sedan.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/cla-sedan/byo-options/2027-CLA-BEV-SEDAN-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/cla/sedan",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-cla-coupe": {
+  "file": "images/mercedes-cla-coupe.avif",
+  "src": "https://media.oneweb.mercedes-benz.com/images/dynamic/nafta/US/118346/806/iris.png?q=COSY-EU-100-1713d0VXqaWFqtyO67PobzIr3eWsrrCsdRRzwQZg9pZbMw3SGtGXOtsd2sDcUfp8fXGEubSJ0l3IrOB2NMEbApjtwI5uVQDQC31C1kzNwtnm7jA7mhKV5XN%25vq4t9yLRgLFYaxPrSrH1yJRn8wYzyoiZBJYM4FvIPTg9Ukm6tTnuNpMLhKV0YV%25vqGBIyLRKOXYaxHahrH18B%25n8wiz2oiZ4kIM4FgRrTg735wrcldu637oHaWk9Q6DF1s1n2nvligKfLlCVzWcY54I&BKGND=9&IMGT=P27&POV=be040%2Cpzm&cp=5bGZs3ZqvblYTH6ckO0W3A&fb=1&im=",
+  "page": "https://www.mbusa.com/en/vehicles/class/cla/coupe",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-c-class": {
+  "file": "images/mercedes-c-class.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my26/c-class/class-page/series-ncm/2026-C-SEDAN-HC-D.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/c-class/sedan",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-e-class": {
+  "file": "images/mercedes-e-class.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/e-class/e-sedan/byo-options/2027-E-SEDAN-HC-D.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/e-class/sedan",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-e-class-wagon": {
+  "file": "images/mercedes-e-class-wagon.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/e-class/e-wagon/byo-options/2027-E-WAGON-HC-D.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/e-class/wagon",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-eqe-sedan": {
+  "file": "images/mercedes-eqe-sedan.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my26/eqe-class/eqe-sedan/class-page/series/2026-EQE-SEDAN-CPH-XL.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/eqe/sedan",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-eqs-sedan": {
+  "file": "images/mercedes-eqs-sedan.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/eqs-class/eqs-sedan/byo-options/2027-EQS-SEDAN-HC-D.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/eqs/sedan",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-s-class": {
+  "file": "images/mercedes-s-class.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/s-sedan/byo-options/2027-S-SEDAN-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/s-class/sedan",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-maybach-s": {
+  "file": "images/mercedes-maybach-s.avif",
+  "src": "https://media.oneweb.mercedes-benz.com/images/dynamic/nafta/US/223977/807/iris.png?q=COSY-EU-100-1713d0VXqbYVng9jfZobxEnlqHI5QqqrQCPPnU2G2BTxm7skt0uBI5TB2rQm6ApnksS5uoSiaC3Mt3czNTcDz7j6XE5KVSJlRvqtO5hLRcbC1axXIHKH1JQ9v8wOkD8iZbmWT4FIY5Hg9QrCgPDknzdeWmoWfsdhMqgUf%25TRUGEy6xc0lYS1TB2rt4vApncgO5uoX%25bC3MJymzNTO7A7j6pPiKVSueCvqt3sxLRcNRLaxXjleH1JV2k8wOqNLiZbRj54FIxV%25g9Q1sgPDkwUTeWmZL5sdhFagUf%259HUGEyDgc0lYWBHB2rdNrApnfaL5uoRukC3Mx9MzNT1DP7j6wEqKVSZaIvqtFHvLRc981axXDAeH1JW6s8wOdSLiZbf4G4FIEgHg9QlPSPDk2eIeWmplfsdhuvgUf%253LlGEysLh0lYUFYB2rG9uApn1pS5uowFkC3MZ9OzNTFfQ7j6lP%25KVS2V4vqtpqxLRcuB7axX3AXH1JN6h8wOjSMiZbVt54FIqL0g9QRaQPDkxHIeWm1s5sdhwUsUf%25ZG%25GEyF0O0lY9BHB2rDNvApnWj35uodVrC3Mr4BzNTngz7j6oPqKVSMeyvqtTqxLRc687axXFGyH1J91B8wODA5ig8LYnyHjC3MddmzNT9fA7j6DE7KVSWlSvqtd0QLRcfBLaxXETKH1Jl6B8wO2KLiZb3uC4FIw56g9QZCzPDkFjneWm9V5sdhDqSUf%25Ww%25GEydAG0lYf5bB2rE4BApnlhn5uo2%254C3MpzBzNTuej7j63sUKVSNUZvqtjZ%25LRcYMPaxX1GnH1Jw1J8wOZwAiZbFua4FI93og9QDqMPDkWvIeWmds4sdRSjQ4BoY6USE76uOfhKU%25mIlIgMg1oDdxrwoVXqyBijW7&BKGND=9&IMGT=P27&POV=be040%2Cpzm&cp=5bGZs3ZqvblYTH6ckO0W3A&fb=1&im=",
+  "page": "https://www.mbusa.com/en/vehicles/class/maybach-s-class/sedan",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-gla": {
+  "file": "images/mercedes-gla.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/gla-class/suv/byo-options/2027-GLA-SUV-HC-D-1.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/gla/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-glb": {
+  "file": "images/mercedes-glb.avif",
+  "src": "https://media.oneweb.mercedes-benz.com/images/dynamic/nafta/US/247646/806/iris.png?q=COSY-EU-100-1713d0VXqaWFqtyO67PobzIr3eWsrrCsdRRzwQZg9pZbMw3SGtle9tsd2HdcUfpO6XGEubYJ0l3ofOB2NS1bApRARI5ux6YQC30M1kzNBtum7j86ZhKViKw%25vq4JNyLRg32YaxPrSrH1yJRn8wYzyoiZB5pM4FAOrTg9LQe6PDacpSeWHnStsd8B3cUfDO6XGE5GXJ0lCrnOIJtR1qXgoiZC7%25M4F8mQTg9jvZ6PDePoSeWsKMtsdUHxcUfGryXGE09SJ0lBOVOBi1aftkV3xb15Z8fun2rbpldCdcqcgVGB4NPVHF8ukSa0Y&BKGND=9&IMGT=P27&POV=be040%2Cpzm&cp=5bGZs3ZqvblYTH6ckO0W3A&fb=1&im=",
+  "page": "https://www.mbusa.com/en/vehicles/class/glb/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-eqb": {
+  "file": "images/mercedes-eqb.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my25/eqb-class/class-page/series/2025-EQB-SUV-CPH-XL.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/eqb/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-glc": {
+  "file": "images/mercedes-glc.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/glc-class/glc-suv/byo-options/2027-GLC-SUV-HC-D.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/glc/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-glc-electric": {
+  "file": "images/mercedes-glc-electric.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/glc-class/glc-suv/byo-options/2027-GLC-SUV-BEV-1-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/glc/suv-bev",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-glc-coupe": {
+  "file": "images/mercedes-glc-coupe.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/glc-class/glc-coupe/byo-options/2027-GLC-COUPE-HC-D.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/glc/coupe",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-gle": {
+  "file": "images/mercedes-gle.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/gle-class/gle-suv/byo-options/2027-GLE-SUV-HC-D-1.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/gle/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-gle-coupe": {
+  "file": "images/mercedes-gle-coupe.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/gle-class/gle-coupe/byo-options/2027-GLE-Coupe-HC-D.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/gle/coupe",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-eqe-suv": {
+  "file": "images/mercedes-eqe-suv.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/eqe-class/eqe-suv/byo-options/2027-EQE-SUV-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/eqe/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-eqs-suv": {
+  "file": "images/mercedes-eqs-suv.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/eqs-class/eqs-suv/byo-options/2027-EQS-SUV-1-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/eqs/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-gls": {
+  "file": "images/mercedes-gls.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/gls-class/gls-suv/byo-options/2027-GLS-SUV-HC-D-1.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/gls/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-g-class": {
+  "file": "images/mercedes-g-class.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/g-class/byo-options/2027-G-SUV-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/g-class/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-maybach-gls": {
+  "file": "images/mercedes-maybach-gls.avif",
+  "src": "https://media.oneweb.mercedes-benz.com/images/dynamic/nafta/US/167978/807/iris.png?q=COSY-EU-100-1713d0VXqbSFng9jfZobxEnlqHI5QqqrQCPPnU2GOpJxm7skt0uBMFsB2rT9uApn6zi5uoSUbC3MtqMzNTcRh7j6XxoKVSIeyvqtQqgLRckR1axXmF0H1JV0s8wOqBLiZbRZi4FIxVDg9Q1qSPDkwUkeWmZL4sdhFasUf%259GLGEyDu60lYjaSB2rVCBApnqgK5uoRCaC3MxzBzNT17h7j6wxbKVSZsRvqtWqbLRcdEmaxXfuyH1JN0o8wOjwUiZbVZ94FIqeYg9QRaQPDkxHdeWm1sKsdhw2MUf%25ZpJGEyFuh0lYhasB2r%25HBApny8n5uoVuNC3MqgPzKCBbQO5feWmqVMsdhDqCUf%25WI%25GEydag0lY2aKB2rp2rApnuDY5uo3%25aC3MNzBzNWQFnBLJtI7QWfD1ywTg76MrqrAOAfJuNdcEJ9hDSL0F34&BKGND=9&IMGT=P27&POV=be040%2Cpzm&cp=5bGZs3ZqvblYTH6ckO0W3A&fb=1&im=",
+  "page": "https://www.mbusa.com/en/vehicles/class/maybach-gls/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-maybach-eqs-suv": {
+  "file": "images/mercedes-maybach-eqs-suv.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my26/eqs-class/eqs-suv-maybach/class-page/EQS-maybach-design-hero.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-cle-coupe": {
+  "file": "images/mercedes-cle-coupe.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/cle-class/cle-coupe/byo-options/2027-CLE-Coupe-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/cle/coupe",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-cle-cabriolet": {
+  "file": "images/mercedes-cle-cabriolet.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/cle-class/cle-cab/byo-options/2027-CLE-CAB-HC.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/cle/cabriolet",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-amg-gt": {
+  "file": "images/mercedes-amg-gt.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/amg-gt-class/amg-gt-2-dr/byo-options/2027-AMG-GT-COUPE-HC-D-1.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-2-door/mercedes-amg-gt-2-door-coupe",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-amg-gt-4door": {
+  "file": "images/mercedes-amg-gt-4door.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/amg-gt-class/amg-gt-4-dr/byo-options/2027-AMG-GT-4DR-COUPE-HC-02.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-4-door/mercedes-amg-gt-4-door-coupe",
+  "fetched": "2026-12-01"
+ },
+ "mercedes-sl": {
+  "file": "images/mercedes-sl.webp",
+  "src": "https://www.mbusa.com/content/dam/mb-nafta/us/myco/my27/sl-class/byo-options/2027-AMG-SL-ROADSTER-HC-D-1.jpg",
+  "page": "https://www.mbusa.com/en/vehicles/class/sl/roadster",
+  "fetched": "2026-12-01"
+ },
+ "porsche-911": {
+  "file": "images/porsche-911.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1485/61bca64942/model-9921s2-side-shot_a15913de913b4203ae6d23366d67adae.png/m/5000x1485/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-911-cabriolet": {
+  "file": "images/porsche-911-cabriolet.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1485/6d8a934ea3/model-9923s2-side-shot_249c52d5540c486dae73dd55cd4eb07e.png/m/5000x1485/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-taycan": {
+  "file": "images/porsche-taycan.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1390/cbb6569be9/model-y1adj1-side-shot_e1c0e39dcd7444bd81e1ffbac43285a0.png/m/5000x1390/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-panamera": {
+  "file": "images/porsche-panamera.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1393/9133725134/model-yaadz1-side-shot_dae3358f87054b4bab88c6b67823c689.png/m/5000x1393/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-macan": {
+  "file": "images/porsche-macan.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1759/6fdbad6fdc/model-95bbv1-2026-side-shot_92a196907ebe4d70a73c2151852d954c.png/m/5000x1759/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-macan-electric": {
+  "file": "images/porsche-macan-electric.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1705/4133d54547/model-xabdc1-side-shot_a1f58711408346f4b85f9e4bcbe7dee4.png/m/5000x1705/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-cayenne": {
+  "file": "images/porsche-cayenne.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1795/39b993592c/model-9yabj1-side-shot_4f6a64c3e0b648eea3e0df876fc3e5bc.png/m/5000x1795/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-cayenne-coupe": {
+  "file": "images/porsche-cayenne-coupe.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1744/640fd40aa7/model-9ybbj1-side-shot_1d08f39e425d4bc8a242fa43bc9ab586.png/m/5000x1744/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ },
+ "porsche-cayenne-electric": {
+  "file": "images/porsche-cayenne-electric.avif",
+  "src": "https://images.porsche.com/f/285489813253582/5000x1795/5743da1e90/model-x1abb1-side-shot.png/m/5000x1795/smart/filters:format(avif)",
+  "page": "https://www.porsche.com/usa/models",
+  "fetched": "2026-12-01"
+ }
+}
