@@ -47,7 +47,7 @@ jobs:
           git config user.name "catalog-bot"
           git config user.email "catalog-bot@users.noreply.github.com"
           rm -f package.json package-lock.json
-          git add images data/images.json
+          git add -A images data/images.json
           git diff --cached --quiet || git commit -m "Update official photos [skip ci]"
           git push
       - uses: actions/upload-artifact@v4

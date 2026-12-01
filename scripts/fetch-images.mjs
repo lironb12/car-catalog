@@ -24,6 +24,7 @@ await ctx.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { ge
 
 async function save(buf, ct, key) {
   const file = `images/${key}.${extOf(ct)}`;
+  for (const e of ['jpg', 'png', 'webp', 'avif']) if (`images/${key}.${e}` !== file) await fs.rm(`images/${key}.${e}`, { force: true });
   await fs.writeFile(file, buf);
   return file;
 }
