@@ -7,7 +7,7 @@ import fs from 'node:fs/promises';
 import { chromium } from 'playwright';
 
 const force = process.argv.includes('--force');
-const only = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
+const only = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
 const cat = JSON.parse(await fs.readFile('data/catalog.json', 'utf8'));
 let man = {};
 try { man = JSON.parse(await fs.readFile('data/images.json', 'utf8')); } catch {}
@@ -40,7 +40,7 @@ async function direct(url, key, referer) {
   } finally { await page.close(); }
 }
 
-async function fromPage(url, key) {
+async function fromPage(url, key, line = {}) {
   const page = await ctx.newPage();
   const bodies = new Map();
   page.on('response', async r => {
@@ -65,6 +65,8 @@ async function fromPage(url, key) {
       return { src: i.currentSrc || i.src, w: i.naturalWidth, h: i.naturalHeight, top: r.top + scrollY, shown: r.width * r.height };
     }).filter(c => c.src && c.w >= 900 && c.h >= 300 && c.w / c.h > 1.2 && c.w / c.h < 3.8));
     cands.sort((a, b) => (b.shown - a.shown) || (a.top - b.top));
+    if (line.pickTop) cands.sort((a, b) => a.top - b.top);
+    if (line.skip) cands.splice(0, line.skip);
     for (const c of cands) {
       if (BAD.test(c.src)) continue;
       let hit = bodies.get(c.src);
@@ -84,13 +86,13 @@ const report = [];
 for (const [b, B] of Object.entries(cat.brands)) {
   for (const l of B.lines) {
     const key = `${b}-${l.id}`;
-    if (only && !key.startsWith(only)) continue;
+    if (only.length && !only.some(o => key.startsWith(o))) continue;
     if (man[key] && !force) continue;
     console.log('…', key);
     try {
       let got;
       if (l.img) got = await direct(l.img, key, l.page);
-      else if (l.page) got = await fromPage(l.page, key);
+      else if (l.page) got = await fromPage(l.page, key, l);
       else { report.push(`- ${key}: no source`); continue; }
       man[key] = { file: got.file, src: got.src, page: l.page || null, fetched: new Date().toISOString().slice(0, 10) };
       report.push(`+ ${key}: ${got.file} (${Math.round(got.bytes / 1024)} KB${got.w ? `, ${got.w}x${got.h}` : ''})`);

@@ -376,7 +376,8 @@
        "P"
       ]
      ],
-     "page": "https://www.bmw.co.uk/en/all-models/3-series/3-series-touring/3-series-touring-g21-ice-lci.html"
+     "page": "https://www.bmw.co.uk/en/all-models/3-series/3-series-touring/3-series-touring-g21-ice-lci.html",
+     "skip": 1
     },
     {
      "id": "i3",
@@ -415,7 +416,8 @@
        "P"
       ]
      ],
-     "page": "https://www.bmw.co.uk/en/all-models/4-series/coupe/bmw-4-series-coupe.html"
+     "page": "https://www.bmw.co.uk/en/all-models/4-series/coupe/bmw-4-series-coupe.html",
+     "skip": 1
     },
     {
      "id": "4-gran-coupe",
@@ -457,7 +459,8 @@
        "P"
       ]
      ],
-     "page": "https://www.bmw.co.uk/en/all-models/4-series/4-series-cabrio/bmw-4-series-convertible.html"
+     "page": "https://www.bmw.co.uk/en/all-models/4-series/4-series-cabrio/bmw-4-series-convertible.html",
+     "skip": 1
     },
     {
      "id": "5-sedan",
@@ -524,7 +527,8 @@
        "E"
       ]
      ],
-     "page": "https://www.bmw.co.uk/en/all-models/bmw-i/i5/bmw-i5-overview.html"
+     "page": "https://www.bmw.co.uk/en/all-models/bmw-i/i5/bmw-i5-overview.html",
+     "skip": 1
     },
     {
      "id": "7-series",
@@ -637,7 +641,8 @@
        "E"
       ]
      ],
-     "page": "https://www.bmw.co.uk/en/all-models/x-models/X2/bmw-x2-overview.html"
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/X2/bmw-x2-overview.html",
+     "skip": 1
     },
     {
      "id": "x3",
@@ -680,7 +685,8 @@
        "E"
       ]
      ],
-     "page": "https://www.bmw.co.uk/en/all-models/x-models/ix3/bmw-ix3.html"
+     "page": "https://www.bmw.co.uk/en/all-models/x-models/ix3/bmw-ix3.html",
+     "skip": 1
     },
     {
      "id": "x4",
@@ -2006,7 +2012,8 @@
        200500
       ]
      ],
-     "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-4-door/mercedes-amg-gt-4-door-coupe"
+     "page": "https://www.mbusa.com/en/vehicles/class/amg-gt-4-door/mercedes-amg-gt-4-door-coupe",
+     "skip": 1
     },
     {
      "id": "sl",
